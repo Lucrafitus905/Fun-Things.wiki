@@ -1,1 +1,1 @@
-Welcome to the Fun-Things wiki!
+Feel at home here buckaroo
